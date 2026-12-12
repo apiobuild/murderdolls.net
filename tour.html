@@ -82,6 +82,13 @@
     .show { grid-template-columns:1fr; gap:10px; }
     .tickets { justify-self:start; }
   }
+  .bandsintown { margin-top:32px; border:1px solid #472321; }
+  .bandsintown summary { min-height:44px; padding:12px 16px; color:#fff; cursor:pointer; font:600 1rem/1.4 'Oswald',sans-serif; }
+  .bandsintown summary:hover { background:#201312; }
+  .bandsintown summary:focus-visible { outline:2px solid #ff625b; outline-offset:3px; }
+  .bandsintown-body { min-width:0; padding:0 clamp(12px, 3vw, 24px) 20px; }
+  .bandsintown-fallback { color:#e8e6e3; font-size:.9rem; }
+  .bandsintown-fallback a { color:#ff827c; }
 </style>
 </head>
 <body>
@@ -192,6 +199,58 @@
         <a class="tickets" href="https://www.graspop.be/en/line-up/list" target="_blank" rel="noopener" aria-label="Tickets and info for Graspop Metal Meeting">Tickets &amp; info</a>
       </li>
     </ul>
+    <details class="bandsintown" id="bandsintown">
+      <summary>Follow &amp; RSVP on Bandsintown</summary>
+      <div class="bandsintown-body">
+        <p class="bandsintown-fallback">For show alerts and fan requests, visit <a href="https://www.bandsintown.com/a/2432-murderdolls" target="_blank" rel="noopener">Murderdolls on Bandsintown</a>.</p>
+        <a class="bit-widget-initializer"
+          data-artist-name="id_2432"
+          data-app-id="c47e227b12047c60a2c3ab774a0d4415"
+          data-layout-style="classic"
+          data-max-width="936px"
+          data-font="Oswald"
+          data-google-font="true"
+          data-font-weight="bold"
+          data-background-color="rgba(0,0,0,1)"
+          data-text-color="rgba(232,230,227,1)"
+          data-accent-color="rgba(207,66,60,1)"
+          data-date-format="MMMM D, YYYY"
+          data-date-capitalization="capitalize"
+          data-standalone-date-col="true"
+          data-button-border-radius="0px"
+          data-fan-cta-style="filled"
+          data-event-ticket-cta-bg-color="rgba(207,66,60,1)"
+          data-event-ticket-cta-border-color="rgba(207,66,60,1)"
+          data-event-ticket-cta-text-color="rgba(255,255,255,1)"
+          data-event-rsvp-cta-bg-color="rgba(42,42,42,1)"
+          data-event-rsvp-cta-border-color="rgba(42,42,42,1)"
+          data-event-rsvp-cta-text-color="rgba(255,255,255,1)"
+          data-follow-section-cta-bg-color="rgba(207,66,60,1)"
+          data-follow-section-cta-border-color="rgba(207,66,60,1)"
+          data-follow-section-cta-text-color="rgba(255,255,255,1)"
+          data-play-my-city-cta-bg-color="rgba(207,66,60,1)"
+          data-play-my-city-cta-border-color="rgba(207,66,60,1)"
+          data-play-my-city-cta-text-color="rgba(255,255,255,1)"
+          data-play-my-city-position="top"
+          data-follow-section-position="bottom"
+          data-play-my-city-header-text="Not seeing your city?"></a>
+      </div>
+    </details>
+    <script>
+      (() => {
+        const panel = document.getElementById('bandsintown');
+        function loadWidget() {
+          if (!panel.open) return;
+          panel.removeEventListener('toggle', loadWidget);
+          const script = document.createElement('script');
+          script.src = 'https://widgetv3.bandsintown.com/main.min.js';
+          script.async = true;
+          document.head.append(script);
+        }
+        panel.addEventListener('toggle', loadWidget);
+        loadWidget();
+      })();
+    </script>
   </main>
   <footer>
     <div class="socials">

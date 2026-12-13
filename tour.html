@@ -67,20 +67,8 @@
   .tour { min-width:0; padding:clamp(40px, 7vw, 84px) clamp(22px, 6vw, 72px); }
   .eyebrow { color:#ff625b; font:600 .85rem 'Oswald',sans-serif; letter-spacing:.16em; text-transform:uppercase; }
   .tour h1 { margin:3px 0 30px; font:600 clamp(2.9rem, 9vw, 5.75rem)/1.1 'Oswald',sans-serif; text-transform:uppercase; }
-  .shows { list-style:none; border-top:1px solid #472321; }
-  .show { display:grid; grid-template-columns:minmax(155px, 1fr) minmax(0, 1.35fr) auto; gap:18px; align-items:center; padding:22px 0; border-bottom:1px solid #472321; }
-  .show-date { font:600 1.15rem 'Oswald',sans-serif; }
-  .show-date small { display:block; font:400 .85rem/1.45 system-ui,sans-serif; margin-top:4px; color:#c5bdb7; }
-  .show-details h2 { font:600 1.3rem/1.25 'Oswald',sans-serif; }
-  .show-details p { margin-top:4px; color:#c5bdb7; font-size:.9rem; }
-  .tickets { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:8px 13px; border:1px solid #cf423c; color:#fff; font:600 .89rem 'Oswald',sans-serif; letter-spacing:.04em; text-transform:uppercase; text-decoration:none; }
-  .tickets:hover { background:#a3221e; }
   @media (max-width:760px) {
     .frame { min-height:100svh; }
-  }
-  @media (max-width:540px) {
-    .show { grid-template-columns:1fr; gap:10px; }
-    .tickets { justify-self:start; }
   }
 </style>
 </head>
@@ -102,96 +90,38 @@
   <main class="tour" aria-labelledby="tour-title">
     <p class="eyebrow">Murderdolls live</p>
     <h1 id="tour-title">Tour dates</h1>
-    <ul class="shows">
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-04">June 4, 2027</time>
-          <small>Friday</small>
-        </div>
-        <div class="show-details">
-          <h2>Whisky A Go Go</h2>
-          <p>West Hollywood, CA</p>
-        </div>
-        <a class="tickets" href="https://www.ticketweb.com/event/murderdolls-whisky-a-go-go-tickets/15067703" target="_blank" rel="noopener" aria-label="Tickets and info for Murderdolls at Whisky A Go Go">Tickets &amp; info</a>
-      </li>
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-09">June 9, 2027</time>
-          <small>Wednesday</small>
-        </div>
-        <div class="show-details">
-          <h2>Palác Akropolis</h2>
-          <p>Prague, Czechia</p>
-        </div>
-        <a class="tickets" href="https://obscure.cz/cs/tickets/detail/murderdolls-1170" target="_blank" rel="noopener" aria-label="Tickets and info for Palác Akropolis">Tickets &amp; info</a>
-      </li>
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-10">June 10, 2027</time>
-          <small>Thursday</small>
-        </div>
-        <div class="show-details">
-          <h2>Nova Rock</h2>
-          <p>Nickelsdorf, Austria</p>
-        </div>
-        <a class="tickets" href="https://www.novarock.at/en/tickets/" target="_blank" rel="noopener" aria-label="Tickets and info for Nova Rock">Tickets &amp; info</a>
-      </li>
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-11">June 11, 2027</time>
-          <small>Friday</small>
-        </div>
-        <div class="show-details">
-          <h2>Turock</h2>
-          <p>Essen, Germany</p>
-        </div>
-        <a class="tickets" href="https://turock.ticket.io/" target="_blank" rel="noopener" aria-label="Tickets and info for Turock">Tickets &amp; info</a>
-      </li>
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-13">June 13, 2027</time>
-          <small>Sunday</small>
-        </div>
-        <div class="show-details">
-          <h2>Download Festival</h2>
-          <p>Donington Park, England</p>
-        </div>
-        <a class="tickets" href="https://downloadfestival.co.uk/tickets/" target="_blank" rel="noopener" aria-label="Tickets and info for Download Festival">Tickets &amp; info</a>
-      </li>
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-16">June 16, 2027</time>
-          <small>Wednesday</small>
-        </div>
-        <div class="show-details">
-          <h2>Baroeg</h2>
-          <p>Rotterdam, Netherlands</p>
-        </div>
-        <a class="tickets" href="https://baroeg.stager.co/shop/default/events/111729683" target="_blank" rel="noopener" aria-label="Tickets and info for Baroeg">Tickets &amp; info</a>
-      </li>
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-17">June 17, 2027</time>
-          <small>Thursday</small>
-        </div>
-        <div class="show-details">
-          <h2>Bal Chavaux</h2>
-          <p>Montreuil, France</p>
-        </div>
-        <a class="tickets" href="https://dice.fm/partner/tickets/event/992269?dice_id=11244802&amp;dice_channel=web&amp;dice_tags=organic&amp;dice_campaign=Persona+Grata&amp;dice_feature=mio_marketing&amp;_branch_match_id=1658521102110991175&amp;utm_source=web&amp;utm_campaign=Persona+Grata&amp;utm_medium=mio_marketing&amp;_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XdJM00ySzE2MEwzTLWvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQByvT7oOwAAAA%3D%3D&amp;lng=en-US" target="_blank" rel="noopener" aria-label="Tickets and info for Bal Chavaux">Tickets &amp; info</a>
-      </li>
-      <li class="show">
-        <div class="show-date">
-          <time datetime="2027-06-18">June 18, 2027</time>
-          <small>Friday · Marquee stage</small>
-        </div>
-        <div class="show-details">
-          <h2>Graspop Metal Meeting</h2>
-          <p>Dessel, Belgium</p>
-        </div>
-        <a class="tickets" href="https://www.graspop.be/en/line-up/list" target="_blank" rel="noopener" aria-label="Tickets and info for Graspop Metal Meeting">Tickets &amp; info</a>
-      </li>
-    </ul>
+    <a class="bit-widget-initializer"
+      data-artist-name="id_2432"
+      data-app-id="c47e227b12047c60a2c3ab774a0d4415"
+      data-layout-style="classic"
+      data-max-width="936px"
+      data-font="Oswald"
+      data-google-font="true"
+      data-font-weight="bold"
+      data-background-color="rgba(0,0,0,1)"
+      data-text-color="rgba(232,230,227,1)"
+      data-accent-color="rgba(207,66,60,1)"
+      data-date-format="MMMM D, YYYY"
+      data-date-capitalization="capitalize"
+      data-standalone-date-col="true"
+      data-button-border-radius="0px"
+      data-fan-cta-style="filled"
+      data-event-ticket-cta-bg-color="rgba(207,66,60,1)"
+      data-event-ticket-cta-border-color="rgba(207,66,60,1)"
+      data-event-ticket-cta-text-color="rgba(255,255,255,1)"
+      data-event-rsvp-cta-bg-color="rgba(42,42,42,1)"
+      data-event-rsvp-cta-border-color="rgba(42,42,42,1)"
+      data-event-rsvp-cta-text-color="rgba(255,255,255,1)"
+      data-follow-section-cta-bg-color="rgba(207,66,60,1)"
+      data-follow-section-cta-border-color="rgba(207,66,60,1)"
+      data-follow-section-cta-text-color="rgba(255,255,255,1)"
+      data-play-my-city-cta-bg-color="rgba(207,66,60,1)"
+      data-play-my-city-cta-border-color="rgba(207,66,60,1)"
+      data-play-my-city-cta-text-color="rgba(255,255,255,1)"
+      data-play-my-city-position="top"
+      data-follow-section-position="bottom"
+      data-play-my-city-header-text="Not seeing your city?"></a>
+    <script src="https://widgetv3.bandsintown.com/main.min.js" defer></script>
   </main>
   <footer>
     <div class="socials">
